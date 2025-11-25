@@ -1,0 +1,5 @@
+/* Button styles are defined in global index.css */
+.btn-icon {
+    display: inline-flex;
+    align-items: center;
+}

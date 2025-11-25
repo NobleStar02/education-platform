@@ -1,0 +1,344 @@
+.ad-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    animation: fadeIn 0.3s ease;
+}
+
+.ad-modal-content {
+    position: relative;
+    max-width: 500px;
+    width: 90%;
+    padding: var(--spacing-2xl);
+    animation: slideUp 0.3s ease;
+}
+
+.close-btn {
+    position: absolute;
+    top: var(--spacing-lg);
+    right: var(--spacing-lg);
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: var(--text-primary);
+}
+
+.ad-modal-header {
+    text-align: center;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.coin-icon-large {
+    font-size: 4rem;
+    color: #ffd700;
+    margin-bottom: var(--spacing-md);
+    animation: bounce 1s infinite;
+}
+
+.ad-modal-header h2 {
+    font-size: 1.75rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--text-primary);
+}
+
+.ad-modal-header p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.ad-modal-body {
+    text-align: center;
+}
+
+.reward-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+    padding: var(--spacing-xl);
+    background: rgba(255, 215, 0, 0.1);
+    border-radius: var(--radius-lg);
+    border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.reward-amount {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffd700;
+}
+
+.reward-icon {
+    font-size: 2.5rem;
+    color: #ffd700;
+}
+
+/* Ad Watching State */
+.ad-watching {
+    text-align: center;
+}
+
+.ad-placeholder {
+    padding: var(--spacing-3xl) var(--spacing-xl);
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.ad-animation {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto var(--spacing-xl);
+}
+
+.pulse-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    border: 3px solid var(--primary-purple);
+    border-radius: 50%;
+    animation: pulse 2s ease-out infinite;
+}
+
+.pulse-ring.delay-1 {
+    animation-delay: 0.5s;
+}
+
+.pulse-ring.delay-2 {
+    animation-delay: 1s;
+}
+
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    color: var(--primary-purple);
+}
+
+.countdown-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.countdown-number {
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1;
+}
+
+.countdown-label {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 10px;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+    margin-bottom: var(--spacing-md);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #6366f1, #a855f7);
+    transition: width 1s linear;
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.8);
+}
+
+.ad-note {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+/* Ad Completed State */
+.ad-completed {
+    text-align: center;
+    padding: var(--spacing-2xl) 0;
+}
+
+.success-animation {
+    margin-bottom: var(--spacing-xl);
+}
+
+.checkmark-circle {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, 0.1);
+    border: 3px solid #22c55e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: scaleIn 0.5s ease;
+}
+
+.checkmark {
+    width: 60px;
+    height: 30px;
+    border-left: 5px solid #22c55e;
+    border-bottom: 5px solid #22c55e;
+    transform: rotate(-45deg);
+    animation: drawCheck 0.5s ease 0.3s forwards;
+    opacity: 0;
+}
+
+.ad-completed h2 {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-lg);
+    color: var(--text-primary);
+}
+
+.reward-earned {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.earned-amount {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: #ffd700;
+    animation: countUp 0.5s ease;
+}
+
+.earned-icon {
+    font-size: 3rem;
+    color: #ffd700;
+    animation: bounce 1s infinite;
+}
+
+.ad-completed p {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes drawCheck {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes countUp {
+    from {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .ad-modal-content {
+        width: 95%;
+        padding: var(--spacing-xl);
+    }
+
+    .coin-icon-large {
+        font-size: 3rem;
+    }
+
+    .reward-amount,
+    .earned-amount {
+        font-size: 2.5rem;
+    }
+
+    .countdown-number {
+        font-size: 3rem;
+    }
+}
